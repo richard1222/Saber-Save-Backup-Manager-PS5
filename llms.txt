@@ -1,0 +1,9 @@
+# Saber Save Backup Manager
+
+Back up PS5 saves to USB or internal storage from a web page.
+
+Status: PPSA99361, web UI port 8732. Installed and registered 2026-12-29; launch test is Richard's.
+
+Author: Richard (Saber). Contributor: Saber (Muse).
+No game files included. Source is in src/. README.md is the main doc.
+Discord: https://discord.gg/kxjXMva2NG
